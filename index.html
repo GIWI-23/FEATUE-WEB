@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feature-Rich Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="preloader"></div>
+
+  <header class="navbar" role="navigation">
+    <h1 class="logo">My Awesome Site</h1>
+    <nav>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="container">
+      <h2 class="typing">Welcome to My Feature-Rich Website</h2>
+      <p>This site showcases 40+ cool features.</p>
+      <div class="counters">
+        <div><span class="counter" data-target="100">0</span><p>Projects</p></div>
+        <div><span class="counter" data-target="250">0</span><p>Clients</p></div>
+        <div><span class="counter" data-target="500">0</span><p>Followers</p></div>
+      </div>
+      <button onclick="openModal()">Open Modal</button>
+      <div id="date-display"></div>
+    </section>
+
+    <section id="gallery">
+      <h2>Image Gallery</h2>
+      <div class="gallery">
+        <img loading="lazy" src="https://via.placeholder.com/150" alt="Sample Image" />
+        <img loading="lazy" src="https://via.placeholder.com/150" alt="Sample Image" />
+        <img loading="lazy" src="https://via.placeholder.com/150" alt="Sample Image" />
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>FAQ</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-header">What is this site?</button>
+          <div class="accordion-content">A demo of HTML, CSS, and JS features.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">How does dark mode work?</button>
+          <div class="accordion-content">It toggles a CSS class and saves preference.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form" aria-label="Contact form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <button id="scroll-top" aria-label="Scroll to top">⬆️</button>
+    <p>&copy; 2025 Feature-Rich Website</p>
+  </footer>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <p>This is a modal popup!</p>
+    </div>
+  </div>
+
+  <div id="toast">Form submitted successfully!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
